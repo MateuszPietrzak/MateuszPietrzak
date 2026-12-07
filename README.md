@@ -3,9 +3,9 @@
 
 The Hague, The Netherlands
 
-Bachelor of Computer Science and Engineering student at TU Delft.
+Master's of Computer Science and Engineering student at TU Delft.
 
-Working as a Developer at Solibri.
+Working as a developer at Solibri.
 
 ### Things I like
 - Haskell
