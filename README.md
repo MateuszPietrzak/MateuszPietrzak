@@ -19,6 +19,7 @@ Working as a developer at Solibri.
 ### Things I have work experience with, but not necessairly like
 - Typescript
 - THREE.js
+- Java
 - Vue.js
 - .NET and ASP.NET
 
