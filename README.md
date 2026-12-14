@@ -7,6 +7,8 @@ Master's of Computer Science and Engineering student at TU Delft.
 
 Working as a developer at Solibri.
 
+If I'm not programming, most likely I'm crashing my tiny drone around the house or practicing blindfolded speecdcubing.
+
 ### Things I like
 - Haskell
 - Rust
@@ -16,7 +18,7 @@ Working as a developer at Solibri.
 - Blender
 - Postgres
 
-### Things I have work experience with, but not necessairly like
+### Things I have work experience with, but not necessarily like
 - Typescript
 - THREE.js
 - Java
